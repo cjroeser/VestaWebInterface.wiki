@@ -1,1 +1,1 @@
-Coming Soon
+Run the command bash <(curl -s https://cdgco.github.io/uninstall) to remove VWI Backend.
